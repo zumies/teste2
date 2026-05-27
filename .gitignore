@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.mlx.pid
+.webui.pid
+logs/
+data/
