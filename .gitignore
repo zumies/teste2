@@ -5,3 +5,5 @@ __pycache__/
 .webui.pid
 logs/
 data/
+results*.csv
+results*.json
